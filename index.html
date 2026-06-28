@@ -753,7 +753,7 @@ const GAS_WEB_APP_URL = 'YOUR_APPS_SCRIPT_WEB_APP_URL_HERE'; // *** สำคั
 
 async function sendToGoogleSheet(action, payload) {
   try {
-    const response = await fetch(GAS_WEB_APP_URL, {
+    const response = await fetch('https://script.google.com/macros/s/AKfycbwlirXZCXBJV0V7amng5Ov54feXVIvZckuwwFZ8a_VmeagfADTzW5cdqrgRVx336fRO/exec', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ action, payload })
@@ -831,7 +831,7 @@ function doRegister() {
   showPage('loginPage');
 
   // บันทึกลง Google Sheet
-  fetch('https://5000-i30momf2dkp9fq8ie0ahy-ca4fcfa2.sg1.manus.computer/api/save-employee', {
+  fetch('https://script.google.com/macros/s/AKfycbwlirXZCXBJV0V7amng5Ov54feXVIvZckuwwFZ8a_VmeagfADTzW5cdqrgRVx336fRO/exec', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(empData)
@@ -955,7 +955,7 @@ function saveProduct() {
   save(); closeModal('modalProduct'); renderAll();
 
   // บันทึกลง Google Sheet
-  fetch('https://5000-i30momf2dkp9fq8ie0ahy-ca4fcfa2.sg1.manus.computer/api/save-product', {
+  fetch('https://script.google.com/macros/s/AKfycbwlirXZCXBJV0V7amng5Ov54feXVIvZckuwwFZ8a_VmeagfADTzW5cdqrgRVx336fRO/exec', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(productData)
@@ -1009,7 +1009,7 @@ function saveWithdraw() {
   showToast('✅ บันทึกรายการเบิกสำเร็จ');
 
   // บันทึกลง Google Sheet
-        fetch('YOUR_WEB_APP_URL_HERE', {
+        fetch('https://script.google.com/macros/s/AKfycbwlirXZCXBJV0V7amng5Ov54feXVIvZckuwwFZ8a_VmeagfADTzW5cdqrgRVx336fRO/exec', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(withdrawData)
@@ -1306,7 +1306,7 @@ function saveFG() {
   save();
   
   // บันทึกลง Google Sheet
-  fetch('https://5000-i30momf2dkp9fq8ie0ahy-ca4fcfa2.sg1.manus.computer/api/save-bom', {
+  fetch('https://script.google.com/macros/s/AKfycbwlirXZCXBJV0V7amng5Ov54feXVIvZckuwwFZ8a_VmeagfADTzW5cdqrgRVx336fRO/exec', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(fgData)
@@ -1430,7 +1430,7 @@ function saveProduction() {
 
   // บันทึกลง Google Sheet ผ่าน Google Apps Script
   const GAS_URL = 'https://script.google.com/macros/s/AKfycby9lri13gCw71WF2pDte-bq2ZmPI_P_gGtAN8cGUqwwp6ku2uGRKlDW6q-Rf4tyPS6qjg/exec';
-  fetch(GAS_URL, {
+  fetch('https://script.google.com/macros/s/AKfycbwlirXZCXBJV0V7amng5Ov54feXVIvZckuwwFZ8a_VmeagfADTzW5cdqrgRVx336fRO/exec', {
     method: 'POST',
     mode: 'no-cors',
     headers: { 'Content-Type': 'application/json' },
